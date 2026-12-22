@@ -236,15 +236,16 @@
   }
 
   /* ---------- controls ---------- */
+  // choosing a step stops the film there, on the middle of the step, until play is pressed
   function go(i) {
     if (!on?.ready) return;
     i = clamp(i, 0, on.last);
-    if (!calm && on.position >= on.end) on.running = true; // stepping back from the end plays on
-    on.position = on.running ? i + 0.03 : i === on.last ? on.end : i + 0.5;
+    on.running = false;
+    on.position = i === on.last ? on.end : i + 0.5;
     showButton();
   }
   const next = () => on && go(step() + 1);
-  const back = () => on && go(on.running && on.position - step() > 0.25 ? step() : step() - 1);
+  const back = () => on && go(step() - 1);
 
   function toggle() {
     if (!on?.ready || calm) return;
@@ -313,7 +314,7 @@
     });
 
     // the links at the end leave the film for a section of the page, unfolding it if it is folded
-    dialog.querySelectorAll('.cap a').forEach((a) =>
+    dialog.querySelectorAll('.cap a[href^="#"]').forEach((a) =>
       a.addEventListener('click', (e) => {
         e.preventDefault();
         root.classList.remove('film-lock');

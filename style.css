@@ -126,16 +126,15 @@ h2{font-size:clamp(1.9rem,3.2vw,2.8rem);font-weight:700;line-height:1.08;letter-
 .videos p{font-size:.95rem;color:var(--muted);margin-top:.3rem}
 
 /* Press */
-.press{margin-top:5rem}
-.press>h3{font-size:1.45rem;font-weight:700;letter-spacing:-.02em}
-.press>ul{margin-top:1.3rem;border-bottom:1px solid var(--line)}
-.press>ul>li{display:grid;grid-template-columns:1fr 3fr;gap:.5rem 4rem;border-top:1px solid var(--line);padding:1.5rem 0 1.7rem}
+.press{padding:5.5rem 0}
+.press .wrap>ul{margin-top:2rem;border-bottom:1px solid var(--line)}
+.press .wrap>ul>li{display:grid;grid-template-columns:1fr 3fr;gap:.5rem 4rem;border-top:1px solid var(--line);padding:1.5rem 0 1.7rem}
 .meta{color:var(--muted);font-size:.95rem}
 .meta strong{display:block;color:var(--ink);font-size:1rem}
-.press h4{font-size:1.45rem;font-weight:700;line-height:1.2;letter-spacing:-.02em;max-width:30em}
-.press h4 a{text-decoration:none}
-.press h4 a:hover{text-decoration:underline}
-.press h4+p{margin-top:.5rem;max-width:42em}
+.press h3{font-size:1.45rem;font-weight:700;line-height:1.2;letter-spacing:-.02em;max-width:30em}
+.press h3 a{text-decoration:none}
+.press h3 a:hover{text-decoration:underline}
+.press h3+p{margin-top:.5rem;max-width:42em}
 
 /* Contact */
 .contact{background:var(--sky);padding:5.5rem 0 1.6rem}
@@ -167,14 +166,13 @@ h2{font-size:clamp(1.9rem,3.2vw,2.8rem);font-weight:700;line-height:1.08;letter-
   .hero{padding-top:5.3rem}
   .claim{font-size:clamp(1.7rem,8.8vw,2.6rem);max-width:none}
   .outlets ul{grid-template-columns:1fr 1fr;justify-content:stretch}
-  .proposal,.articles,.interviews{padding:3.6rem 0}
-  .press{margin-top:3.4rem}
+  .proposal,.articles,.interviews,.press{padding:3.6rem 0}
   .contact{padding-top:3.6rem}
-  .oped,.oped-text,.videos,.press>ul>li{grid-template-columns:1fr}
+  .oped,.oped-text,.videos,.press .wrap>ul>li{grid-template-columns:1fr}
   .videos li:first-child{grid-row:auto}
   .videos li:first-child h3{font-size:1.4rem}
   .videos li:first-child .player::after{width:4rem;height:4rem;background-size:1.6rem}
-  .press h4{font-size:1.25rem}
+  .press h3{font-size:1.25rem}
   .direct a{font-size:clamp(1.05rem,5.6vw,1.6rem)}
 }
 /* On wide screens the opening fills the first screen */
@@ -185,7 +183,7 @@ h2{font-size:clamp(1.9rem,3.2vw,2.8rem);font-weight:700;line-height:1.08;letter-
 }
 
 /* Links that start an animation: a picture with a round play button. film.js reveals them if the browser can play it. */
-.play{display:none;position:relative;margin-top:1.6rem}
+.play{display:none;position:relative;margin-top:1.6rem;text-decoration:none}
 .films .play{display:grid}
 .play img,.play::after{grid-area:1/1;place-self:center}
 .play img{width:100%;height:auto;aspect-ratio:1760/748;object-fit:cover}
@@ -200,12 +198,16 @@ h2{font-size:clamp(1.9rem,3.2vw,2.8rem);font-weight:700;line-height:1.08;letter-
 }
 .play:hover span{background:var(--teal-dark)}
 .proposal .play{margin-top:2.4rem}
+.fuller{margin-top:.9rem;font-size:.95rem}
+.fuller a{font-weight:700}
+.proposal .fuller{color:var(--teal-pale)}
+.proposal .fuller a{color:#fff}
 .proposal .play img{aspect-ratio:16/8;object-position:50% 100%}
 .proposal .play span{background:#fff;color:var(--teal)}
 .proposal .play:hover span{background:var(--sky)}
 
 /* Numbers and sources, with footnotes that open over the text */
-.numbers{margin-top:1.1rem;max-width:46em}
+.numbers{margin-top:1.1rem;max-width:46em;scroll-margin-top:6rem}
 .numbers summary{font-weight:700;cursor:pointer}
 .numbers ul{margin-top:.9rem}
 .numbers li{border-top:1px solid var(--line);padding:.8rem 0;font-size:.95rem}

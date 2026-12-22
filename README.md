@@ -21,8 +21,8 @@ Files:
 - `robots.txt`, `sitemap.xml` – for search engines
 
 Page sections (same order on both pages): opening photo with the headline and
-Esillä mediassa / Featured in; interviews (play on the page); articles (HS op-ed
-first, then press); proposal; contact. When you change content, change both
+Esillä mediassa / Featured in; interviews (play on the page); HS op-ed; proposal;
+newspaper interviews; contact. When you change content, change both
 pages. Wording conventions: say "threat" (uhka / sukupuuttouhka), never "risk";
 say "superintelligent AI", not "advanced AI"; say "agreement", not "treaty";
 avoid time-relative phrases like "this autumn".
