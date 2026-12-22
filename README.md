@@ -9,7 +9,7 @@ Files:
 - `style.css` – shared styles for both pages
 - `hero.jpg` – wide opening image, 2600×690: `photo.jpg` with its blurred sky and beach extended sideways
 - `photo.jpg` – portrait, 800×800 (used by search engines)
-- `page.js` – plays the interviews on the page and keeps the footnotes inside the window
+- `page.js` – plays the interviews on the page
 - `film.js` – the player for the two short animations (see below)
 - `shore.js` – the built 3D scene both animations use, downloaded only when someone starts one. Its source is `src/shore.js` (uses three.js, MIT licence); the first lines say how to rebuild it
 - `two-futures.jpg`, `oceans.jpg` – stills of the first and second animation: the pictures you press to start them, and what is shown with the captions where WebGL is missing
