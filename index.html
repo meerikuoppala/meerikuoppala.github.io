@@ -8,30 +8,40 @@
 <meta name="author" content="Meeri Kuoppala">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://meerikuoppala.fi/">
+<link rel="alternate" hreflang="fi" href="https://meerikuoppala.fi/">
+<link rel="alternate" hreflang="en" href="https://meerikuoppala.fi/en/">
+<link rel="alternate" hreflang="x-default" href="https://meerikuoppala.fi/">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Meeri Kuoppala">
 <meta property="og:title" content="Meeri Kuoppala – tekoälyturvallisuus ja superälyn uhka">
 <meta property="og:description" content="Tutkimuspäällikkö tekoälyturvallisuusorganisaatio ERAssa Cambridgessa. HS Vieraskynä 14.9.2026: Superälyn kehitys voi uhata koko ihmiskuntaa. Käytettävissä haastatteluihin ja tapaamisiin suomeksi ja englanniksi.">
 <meta property="og:url" content="https://meerikuoppala.fi/">
-<meta property="og:image" content="https://meerikuoppala.fi/photo.jpg">
-<meta property="og:image:width" content="800">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="Meeri Kuoppala">
+<meta property="og:image" content="https://meerikuoppala.fi/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Meeri Kuoppala – tutkimuspäällikkö, ERA, Cambridge">
 <meta property="og:locale" content="fi_FI">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="profile:first_name" content="Meeri">
 <meta property="profile:last_name" content="Kuoppala">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Meeri Kuoppala – tekoälyturvallisuus ja superälyn uhka">
-<meta name="twitter:description" content="Research Manager at ERA, an AI safety organisation in Cambridge. Writes on the threat of extinction from superintelligence and international governance. Available for interviews and meetings in Finnish and English.">
-<meta name="twitter:image" content="https://meerikuoppala.fi/photo.jpg">
+<meta name="twitter:description" content="Tutkimuspäällikkö tekoälyturvallisuusorganisaatio ERAssa Cambridgessa. HS Vieraskynä 14.9.2026: Superälyn kehitys voi uhata koko ihmiskuntaa. Käytettävissä haastatteluihin ja tapaamisiin suomeksi ja englanniksi.">
+<meta name="twitter:image" content="https://meerikuoppala.fi/share.jpg">
+<meta name="twitter:image:alt" content="Meeri Kuoppala – tutkimuspäällikkö, ERA, Cambridge">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2325606d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23f5f6f4'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#164a55">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script src="/page.js" defer></script>
+<script src="/film.js" defer></script>
 
 <script type="application/ld+json">
 {
@@ -46,7 +56,8 @@
       "jobTitle": "Research Manager",
       "worksFor": {
         "@type": "Organization",
-        "name": "ERA Fellowship",
+        "name": "ERA",
+        "alternateName": "ERA Fellowship",
         "url": "https://erafellowship.org/"
       },
       "email": "mailto:meeri.kuoppala@gmail.com",
@@ -54,8 +65,7 @@
       "knowsLanguage": ["fi", "en"],
       "knowsAbout": ["AI safety", "Superintelligence", "AI governance", "Existential threats", "Mathematics"],
       "sameAs": [
-        "https://www.linkedin.com/in/meeri-kuoppala-4bb941231/",
-        "https://erafellowship.org/about"
+        "https://www.linkedin.com/in/meeri-kuoppala-4bb941231/"
       ]
     },
     {
@@ -69,472 +79,206 @@
   ]
 }
 </script>
-
-<style>
-  :root{
-    --paper:#f5f6f4;
-    --card:#ffffff;
-    --ink:#20262a;
-    --muted:#5b6a71;
-    --accent:#25606d;
-    --accent-soft:#e3ecec;
-    --rule:#d8ddda;
-  }
-  *{box-sizing:border-box}
-  html{font-size:17px;scroll-behavior:smooth}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:"Newsreader",Georgia,"Times New Roman",serif;
-    line-height:1.65;
-  }
-  main{
-    max-width:40rem;
-    margin:0 auto;
-    padding:4.5rem 1.4rem 3rem;
-  }
-  a{
-    color:var(--accent);
-    text-decoration-thickness:1px;
-    text-underline-offset:3px;
-  }
-  a:focus-visible{
-    outline:2px solid var(--accent);
-    outline-offset:3px;
-    border-radius:2px;
-  }
-
-  /* Header */
-  header{
-    display:flex;
-    align-items:center;
-    gap:1.6rem;
-    margin-bottom:1.6rem;
-  }
-  header img{
-    flex:none;
-    width:8.5rem;
-    height:8.5rem;
-    object-fit:cover;
-    border-radius:50%;
-    box-shadow:0 0 0 4px var(--card),0 0 0 5px var(--rule);
-  }
-  h1{
-    font-size:2.5rem;
-    font-weight:500;
-    letter-spacing:-0.01em;
-    margin:0 0 .35rem;
-    line-height:1.1;
-  }
-  .role{
-    margin:0;
-    color:var(--muted);
-    font-size:1.02rem;
-    line-height:1.45;
-  }
-  nav{
-    display:flex;
-    flex-wrap:wrap;
-    gap:.35rem 1.4rem;
-    padding:.75rem 0;
-    margin:0 0 2.4rem;
-    border-top:1px solid var(--rule);
-    border-bottom:1px solid var(--rule);
-    font-size:.95rem;
-  }
-  nav a{text-decoration:none;color:var(--ink)}
-  nav a:hover{color:var(--accent);text-decoration:underline}
-
-  section{margin:0 0 2.2rem}
-  section p{margin:0 0 1rem}
-  .lead{font-size:1.15rem;line-height:1.6}
-  h2{
-    font-size:.78rem;
-    font-weight:500;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    color:var(--muted);
-    margin:0 0 1.2rem;
-  }
-  .ruled{
-    border-top:1px solid var(--rule);
-    padding-top:1.9rem;
-  }
-  .en-lead{
-    font-style:italic;
-    color:var(--muted);
-  }
-  .en-block{color:#3c474d}
-
-  /* Haastattelut */
-  .videos{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:1.2rem;
-  }
-  .video{
-    display:flex;
-    flex-direction:column;
-    background:var(--card);
-    border:1px solid var(--rule);
-    border-radius:6px;
-    overflow:hidden;
-    text-decoration:none;
-    color:var(--ink);
-    transition:box-shadow .15s ease,transform .15s ease;
-  }
-  .video:hover{
-    box-shadow:0 10px 26px -14px rgba(32,38,42,.35);
-    transform:translateY(-2px);
-  }
-  .thumb{
-    position:relative;
-    aspect-ratio:16/9;
-    background:#cfd6d4;
-  }
-  .thumb img{
-    display:block;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-  }
-  .thumb::after{
-    content:"";
-    position:absolute;
-    left:50%;top:50%;
-    width:3rem;height:3rem;
-    margin:-1.5rem 0 0 -1.5rem;
-    border-radius:50%;
-    background:rgba(20,26,30,.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23fff'/%3E%3C/svg%3E") center/1.6rem no-repeat;
-  }
-  .video .body{padding:.85rem 1rem 1rem}
-  .source{
-    display:block;
-    font-size:.78rem;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    color:var(--accent);
-    margin-bottom:.3rem;
-  }
-  .video h3{
-    font-size:1.08rem;
-    font-weight:500;
-    line-height:1.3;
-    margin:0 0 .45rem;
-  }
-  .video .meta{margin:0}
-
-  /* Kirjoituksia */
-  .meta{
-    color:var(--muted);
-    font-size:.9rem;
-    margin:0 0 1rem;
-  }
-  .featured h3{
-    font-size:1.35rem;
-    font-weight:500;
-    line-height:1.3;
-    margin:0 0 .3rem;
-  }
-  .featured h3 a{color:var(--ink);text-decoration:none}
-  .featured h3 a:hover{color:var(--accent);text-decoration:underline}
-  .clip{margin:1.3rem 0 1.5rem}
-  .clip > a{display:block;width:100%}
-  .clip img{
-    display:block;
-    width:100%;
-    height:auto;
-    border:1px solid var(--rule);
-    border-radius:3px;
-    background:#fff;
-    box-shadow:0 1px 2px rgba(32,38,42,.06),0 10px 28px -14px rgba(32,38,42,.28);
-  }
-  .clip figcaption{
-    font-size:.85rem;
-    color:var(--muted);
-    margin-top:.55rem;
-  }
-  .items{
-    list-style:none;
-    padding:0;
-    margin:1.8rem 0 0;
-    border-top:1px solid var(--rule);
-  }
-  .items li{
-    padding:1.05rem 0;
-    border-bottom:1px solid var(--rule);
-  }
-  .items h3{
-    font-size:1.12rem;
-    font-weight:500;
-    line-height:1.35;
-    margin:0 0 .2rem;
-  }
-  .items h3 a{color:var(--ink);text-decoration:none}
-  .items h3 a:hover{color:var(--accent);text-decoration:underline}
-  .items p{margin:0}
-  .items .desc{font-size:.97rem;margin-top:.35rem}
-
-  /* Ehdotukset */
-  .proposal{
-    margin:0 0 1.3rem;
-    padding:1.1rem 1.3rem 1.15rem;
-    background:var(--card);
-    border:1px solid var(--rule);
-    border-left:3px solid var(--accent);
-    border-radius:0 6px 6px 0;
-  }
-  .proposal p{margin:0 0 .6rem}
-  .proposal ol{margin:0;padding-left:1.4rem}
-  .proposal li{margin:.25rem 0;padding-left:.2rem}
-  .proposal li::marker{color:var(--accent)}
-  .proposal-note{
-    font-size:.85rem;
-    color:var(--muted);
-    margin:-.6rem 0 1.4rem;
-  }
-  .doc-link{
-    display:flex;
-    align-items:center;
-    gap:1rem;
-    padding:.9rem 1.1rem;
-    background:var(--accent-soft);
-    border-radius:6px;
-    text-decoration:none;
-    color:var(--ink);
-  }
-  .doc-link:hover strong{color:var(--accent);text-decoration:underline}
-  .doc-icon{
-    flex:none;
-    width:2.4rem;height:2.9rem;
-    border-radius:3px;
-    background:var(--accent);
-    color:#fff;
-    font-size:.7rem;
-    letter-spacing:.06em;
-    display:flex;align-items:flex-end;justify-content:center;
-    padding-bottom:.35rem;
-  }
-  .doc-link strong{display:block;font-weight:500;font-size:1.08rem;line-height:1.3}
-  .doc-link .meta{display:block;margin:.15rem 0 0;font-size:.85rem;line-height:1.4}
-
-  /* Yhteystiedot */
-  .contact ul{
-    list-style:none;
-    padding:1.1rem 1.3rem;
-    margin:1.3rem 0 0;
-    background:var(--card);
-    border:1px solid var(--rule);
-    border-radius:6px;
-  }
-  .contact li{margin:.25rem 0}
-  .contact li span{
-    display:inline-block;
-    min-width:9.5rem;
-    color:var(--muted);
-  }
-  footer{
-    margin-top:3.2rem;
-    color:var(--muted);
-    font-size:.85rem;
-  }
-  @media (max-width:560px){
-    html{font-size:16px}
-    main{padding-top:2.5rem}
-    header{flex-direction:column;align-items:flex-start;gap:1.2rem}
-    header img{width:7rem;height:7rem}
-    h1{font-size:2.1rem}
-    .videos{grid-template-columns:1fr}
-    .contact li span{display:block;min-width:0;font-size:.85rem}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .video,.video:hover{transition:none;transform:none}
-  }
-</style>
 </head>
 <body>
-<main>
-  <header>
-    <img src="photo.jpg" alt="Meeri Kuoppala" width="800" height="800">
-    <div>
-      <h1>Meeri Kuoppala</h1>
-      <p class="role">Tutkimuspäällikkö, ERA, Cambridge<br>
-      Research Manager, AI safety</p>
-    </div>
-  </header>
-
-  <nav aria-label="Sivun osiot">
-    <a href="#ehdotukset">Ehdotukset</a>
-    <a href="#haastattelut">Haastattelut</a>
-    <a href="#kirjoituksia">Kirjoituksia</a>
-    <a href="#yhteystiedot">Yhteystiedot</a>
-    <a href="#in-english" lang="en">In English</a>
-  </nav>
-
-  <section>
-    <p class="lead">Olen tutkimuspäällikkö tekoälyturvallisuusorganisaatio ERAssa
-    Cambridgessa, jossa ohjaan teknisen
-    tekoälyturvallisuuden tutkimusta. Taustani on tekoälyturvallisuus­tutkimuksessa
-    ja matematiikassa.</p>
-    <p>Kirjoitan ja puhun superälykkään tekoälyn aiheuttamasta sukupuuttouhasta ja sen
-    torjumisesta kansainvälisellä sääntelyllä. Katson, että Suomen tulisi ajaa
-    kansainvälistä sopimusta superälyn kehittämisen kieltämiseksi.</p>
-  </section>
-
-  <section class="ruled" id="ehdotukset">
-    <h2>Mitä ehdotan · What I'm proposing</h2>
-
-    <blockquote class="proposal">
-      <p>Tällä hetkellä ei ole tunnettua tapaa kehittää supertekoälyä ilman,
-      että siitä seuraa välitön sukupuuttouhka ihmiskunnalle. Tämän vuoksi
-      Suomen tulee:</p>
-      <ol>
-        <li>ajaa kansainvälistä sopimusta supertekoälyn kehittämisen kieltämiseksi</li>
-        <li>panostaa sopimuksen valvomiseen tarvittavien todentamismekanismien kehitykseen.</li>
-      </ol>
-    </blockquote>
-
-    <blockquote class="proposal en-block" lang="en">
-      <p>There is currently no known way to develop superintelligent AI without
-      it posing an immediate threat of extinction to humanity. For this reason,
-      Finland should:</p>
-      <ol>
-        <li>push for an international treaty prohibiting the development of superintelligent AI</li>
-        <li>invest in developing the verification mechanisms needed to monitor the treaty.</li>
-      </ol>
-    </blockquote>
-    <p class="proposal-note">Tiivistelmä suosituksista suomalaiseen politiikkaan.
-    <span lang="en">English translated from the Finnish original.</span></p>
-
-    <a class="doc-link" href="suosituksia-suomalaiseen-politiikkaan.pdf">
-      <span class="doc-icon" aria-hidden="true">PDF</span>
-      <span>
-        <strong>Suosituksia suomalaiseen politiikkaan</strong>
-        <span class="meta">Josh Thorsteinson, Nico Penttilä, Vera Sundström,
-        Meeri Kuoppala, Akseli Jussinmäki · 9.11.2026 · PDF, 4 s. (suomeksi)</span>
-      </span>
-    </a>
-  </section>
-
-  <section class="ruled" id="haastattelut">
-    <h2>Haastattelut · Interviews</h2>
-    <div class="videos">
-      <a class="video" href="https://youtu.be/KHPwj3zaSLo">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/KHPwj3zaSLo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"></div>
-        <div class="body">
-          <span class="source">Sanna Ukkola</span>
-          <h3>Tutkija: Tekoäly voi tuhota ihmiskunnan ennen vuotta 2030</h3>
-          <p class="meta">5.11.2026 · Video, 33 min</p>
+<a class="skip" href="#sisalto">Siirry sisältöön</a>
+<main id="sisalto">
+  <div class="opening">
+    <section class="hero">
+      <img class="hero-photo" src="/hero.jpg" alt="Meeri Kuoppala" width="2600" height="690" fetchpriority="high">
+      <div class="wrap">
+        <header class="top">
+          <h1 class="brand">Meeri Kuoppala</h1>
+          <nav aria-label="Sivun osiot">
+            <a href="#haastattelut">Haastattelut</a>
+            <a href="#artikkelit">Artikkelit</a>
+            <a href="#ehdotus">Ehdotus</a>
+            <a href="#yhteystiedot">Yhteystiedot</a>
+          </nav>
+          <a class="lang" href="/en/" lang="en" hreflang="en">In English</a>
+        </header>
+        <p class="claim">Suomen tulee ajaa kansainvälistä sopimusta supertekoälyn kehittämisen kieltämiseksi.</p>
+        <div class="hero-foot">
+          <p>Olen tutkimuspäällikkö tekoälyturvallisuus&shy;organisaatio ERAssa Cambridgessa. Kirjoitan ja puhun superälykkään tekoälyn aiheuttamasta sukupuuttouhasta.</p>
+          <div class="actions">
+            <a class="button" href="#yhteystiedot">Pyydä haastattelua</a>
+          </div>
         </div>
-      </a>
-      <a class="video" href="https://youtu.be/MAgWz3nmG7M">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/MAgWz3nmG7M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"></div>
-        <div class="body">
-          <span class="source">Futucast #660</span>
-          <h3>”Superälykäs tekoäly tappaa todennäköisesti ihmiskunnan”</h3>
-          <p class="meta">5.10.2026 · Podcast, 1 h 11 min</p>
-        </div>
-      </a>
-      <a class="video" href="https://www.youtube.com/watch?v=qUX9gwJgCgo">
-        <div class="thumb"><img src="https://i.ytimg.com/vi/qUX9gwJgCgo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"></div>
-        <div class="body">
-          <span class="source">Tekoälytila</span>
-          <h3>Supertekoälyn kieltoa ajamassa</h3>
-          <p class="meta">20.10.2026 · Podcast, 47 min</p>
-        </div>
-      </a>
+      </div>
+    </section>
+
+    <section class="outlets">
+      <div class="wrap">
+        <h2>Esillä mediassa</h2>
+        <ul>
+          <li><a href="#artikkelit">Helsingin Sanomat</a><span>Vieraskynä, haastattelu</span></li>
+          <li><a href="#lehtijutut">Ilta-Sanomat</a><span>Kaksi haastattelua</span></li>
+          <li><a href="#haastattelut">Sanna Ukkola</a><span>Video</span></li>
+          <li><a href="#haastattelut">Futucast</a><span>Podcast</span></li>
+          <li><a href="#haastattelut">Tekoälytila</a><span>Podcast</span></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <section class="interviews" id="haastattelut">
+    <div class="wrap">
+      <h2>Haastattelut</h2>
+      <ul class="videos">
+        <li>
+          <a class="player" href="https://youtu.be/KHPwj3zaSLo" data-yt="KHPwj3zaSLo" aria-label="Toista: Tutkija: Tekoäly voi tuhota ihmiskunnan ennen vuotta 2030">
+            <img src="https://i.ytimg.com/vi/KHPwj3zaSLo/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" onerror="this.remove()"></a>
+          <h3><a href="https://youtu.be/KHPwj3zaSLo">Tutkija: Tekoäly voi tuhota ihmiskunnan ennen vuotta 2030</a></h3>
+          <p>Sanna Ukkola, 5.11.2026. Video, 33 min</p>
+        </li>
+        <li>
+          <a class="player" href="https://youtu.be/MAgWz3nmG7M" data-yt="MAgWz3nmG7M" aria-label="Toista: ”Superälykäs tekoäly tappaa todennäköisesti ihmiskunnan”">
+            <img src="https://i.ytimg.com/vi/MAgWz3nmG7M/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" onerror="this.remove()"></a>
+          <h3><a href="https://youtu.be/MAgWz3nmG7M">”Superälykäs tekoäly tappaa todennäköisesti ihmiskunnan”</a></h3>
+          <p>Futucast #660, 5.10.2026. Podcast, 1 h 11 min</p>
+        </li>
+        <li>
+          <a class="player" href="https://youtu.be/qUX9gwJgCgo" data-yt="qUX9gwJgCgo" aria-label="Toista: Supertekoälyn kieltoa ajamassa">
+            <img src="https://i.ytimg.com/vi/qUX9gwJgCgo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" onerror="this.remove()"></a>
+          <h3><a href="https://youtu.be/qUX9gwJgCgo">Supertekoälyn kieltoa ajamassa</a></h3>
+          <p>Tekoälytila, 20.10.2026. Podcast, 47 min</p>
+        </li>
+      </ul>
     </div>
   </section>
 
-  <section class="ruled" id="kirjoituksia">
-    <h2>Kirjoituksia ja lehtijuttuja · Writing &amp; press</h2>
+  <section class="articles" id="artikkelit">
+    <div class="wrap">
+      <h2>Kirjoituksia ja lehtijuttuja</h2>
+      <div class="oped">
+        <div class="where">
+          <h3>Superälyn kehitys voi uhata koko ihmiskuntaa</h3>
+          <p>Meeri Kuoppala ja Nate Soares<br>Helsingin Sanomat, Vieraskynä<br>14.9.2026</p>
+        </div>
+        <div>
+          <blockquote cite="https://www.hs.fi/nakemys/art-2000012267952.html"><p>”Superälyn kehittäminen on keskeytettävä kansainvälisellä sopimuksella, kunnes sen turvallisuudesta vallitsee kansainvälisesti vahva tieteellinen yhteisymmärrys.”</p></blockquote>
+          <div class="oped-text">
+            <div>
+              <p>Missään ei ole esitetty uskottavaa suunnitelmaa siitä, miten superälyn tavoitteita ohjataan niin, etteivät ne koidu ihmiskunnan kohtaloksi. Siksi Suomen on ajettava kansainvälistä sopimusta superälyn kehittämisen kieltämiseksi.</p>
+            </div>
+            <div>
+              <p>Kielto on myös valvottavissa: edistyneimmät tekoälypiirit valmistaa pääosin TSMC Taiwanissa EUV-litografialaitteilla, joita vain alankomaalainen ASML pystyy valmistamaan.</p>
+              <p>Nate Soares on Machine Intelligence Research Instituten (MIRI) johtaja ja New York Times <span class="nb">-bestsellerin</span> <em>If Anyone Builds It, Everyone Dies</em> kirjoittaja.</p>
+            </div>
+          </div>
+          <a class="more" href="https://www.hs.fi/nakemys/art-2000012267952.html" hreflang="fi">Lue koko kirjoitus hs.fi:ssä</a>
+        </div>
+      </div>
+      <div class="press" id="lehtijutut">
+        <h3>Haastateltavana lehdissä</h3>
+        <ul>
+          <li>
+            <p class="meta"><strong>Helsingin Sanomat</strong>Politiikka, 30.11.2026</p>
+            <div>
+              <h4><a href="https://www.hs.fi/politiikka/art-2000012446975.html" hreflang="fi">Uusi raportti: Tekoälyn kanssa pitää edetä niin nopeasti, että yhteisymmärrystä ei tarvita</a></h4>
+              <p>Kritisoin, että ulkoministeri Valtosen tilaama tekoälyraportti ohittaa superälyn uhan, vaikka sen piti selvittää tekoälyn ulko- ja turvallisuuspoliittisia vaikutuksia.</p>
+            </div>
+          </li>
+          <li>
+            <p class="meta"><strong>Ilta-Sanomat</strong>Digitoday, 22.9.2026</p>
+            <div>
+              <h4><a href="https://www.is.fi/digitoday/tietoturva/art-2000012287673.html" hreflang="fi">Näin tekoäly tuhoaisi ihmiset</a></h4>
+              <p>Tekoälyn uhkasta ei ole yhtenäistä näkemystä.</p>
+            </div>
+          </li>
+          <li>
+            <p class="meta"><strong>Ilta-Sanomat</strong>Digitoday, 24.9.2026</p>
+            <div>
+              <h4><a href="https://www.is.fi/digitoday/art-2000012296388.html" hreflang="fi">”Tekoäly voi saada valtameretkin kiehumaan” – Kuinka se siihen pystyisi?</a></h4>
+              <p>Tekoälyn täydellinen riistäytyminen käsistä on uhka, johon pitää asiantuntijoiden mukaan varautua.</p>
+              <a class="play" href="#valtameret">
+                <img src="/oceans.jpg" alt="" width="1760" height="748" loading="lazy">
+                <span>Perustelu 40 sekunnissa</span>
+              </a>
+              <details class="numbers" id="luvut">
+                <summary>Luvut ja lähteet</summary>
+                <ul>
+                  <li>Ihmiskunta kuluttaa energiaa noin 600 EJ <span class="nb">vuodessa.<span class="fn"><button type="button">1</button><span class="tip"><a href="https://www.energyinst.org/statistical-review">Energy Institute, Statistical Review of World Energy 2026</a></span></span></span></li>
+                  <li>14 kaksinkertaistumista tarkoittaa 16&nbsp;384-kertaista kulutusta. Se nostaisi maapallon pintalämpötilan noin 100 <span class="nb">asteeseen.<span class="fn"><button type="button">2</button><span class="tip"><a href="https://tmurphy.physics.ucsd.edu/papers/limits-econ-final.pdf">Murphy, Nature Physics 2022</a></span></span><span class="fn"><button type="button">3</button><span class="tip"><a href="https://arxiv.org/abs/2604.23026">Nachtrieb ja Smith 2026, esijulkaisu</a></span></span></span></li>
+                  <li>Energiaa kuluisi enemmän kuin Maahan tulee auringonvaloa, joten tarvittaisiin fuusiovoimaa. Meriveden deuterium sisältää noin tuhat kertaa sen energian, joka valtamerten kiehuttamiseen <span class="nb">tarvitaan.<span class="fn"><button type="button">4</button><span class="tip"><a href="https://www.iter.org/machine/supporting-systems/fuelling">ITER, Fuelling</a></span></span></span></li>
+                  <li>Energiankulutus on kaksinkertaistunut noin viisi kertaa vuoden 1800 <span class="nb">jälkeen.<span class="fn"><button type="button">5</button><span class="tip"><a href="https://ourworldindata.org/energy-production-consumption">Our World in Data, Energy Production and Consumption</a></span></span></span> Tekoälyn rakentamien ja pyörittämien tehtaiden määrä voisi aluksi kaksinkertaistua vuosittain ja myöhemmin paljon <span class="nb">nopeammin.<span class="fn"><button type="button">6</button><span class="tip"><a href="https://www.forethought.org/research/the-industrial-explosion">Forethought 2025, The Industrial Explosion</a></span></span></span></li>
+                </ul>
+              </details>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-    <article class="featured">
-      <h3><a href="https://www.hs.fi/nakemys/art-2000012267952.html">Superälyn kehitys voi uhata koko ihmiskuntaa</a></h3>
-      <p class="meta">Helsingin Sanomat, Vieraskynä, 14.9.2026 · yhdessä Nate Soaresin kanssa</p>
-
-      <figure class="clip">
-        <a href="https://www.hs.fi/nakemys/art-2000012267952.html" aria-label="Lue Vieraskynä Helsingin Sanomien sivuilla">
-          <img src="vieraskyna-hs-2026-09-14.png"
-               alt="Kuvakaappaus Helsingin Sanomien Vieraskynä-kirjoituksesta ”Superälyn kehitys voi uhata koko ihmiskuntaa”, kirjoittajat Meeri Kuoppala ja Nate Soares"
-               width="673" height="823" loading="lazy">
+  <section class="proposal" id="ehdotus">
+    <div class="wrap">
+      <div>
+        <p class="premise">Tällä hetkellä ei ole tunnettua tapaa kehittää supertekoälyä ilman, että siitä seuraa välitön sukupuuttouhka ihmiskunnalle.</p>
+        <a class="play" href="#miksi">
+          <img src="/two-futures.jpg" alt="" width="1920" height="1080" loading="lazy">
+          <span>Miksi? Katso 40 sekunnissa</span>
         </a>
-        <figcaption>Kirjoitus HS:n verkkosivuilla 14.9.2026. <a href="https://www.hs.fi/nakemys/art-2000012267952.html">Lue koko kirjoitus hs.fi:ssä</a>.</figcaption>
-      </figure>
-
-      <p>Kirjoitimme Nate Soaresin kanssa superälyn aiheuttamasta uhasta
-      ihmiskunnalle. Soares on Machine Intelligence Research Instituten (MIRI)
-      johtaja ja New York Times -bestsellerin <em>If Anyone Builds It, Everyone
-      Dies</em> toinen kirjoittaja. Missään ei ole esitetty uskottavaa
-      suunnitelmaa siitä, miten superälyn tavoitteita ohjataan niin, etteivät ne
-      koidu ihmiskunnan kohtaloksi. Siksi Suomen on ajettava kansainvälistä
-      sopimusta superälyn kehittämisen kieltämiseksi. Kielto on myös
-      valvottavissa: edistyneimmät tekoälypiirit valmistaa pääosin TSMC
-      Taiwanissa EUV-litografialaitteilla, joita vain alankomaalainen ASML
-      pystyy valmistamaan.</p>
-    </article>
-
-    <ul class="items">
-      <li>
-        <h3><a href="https://www.hs.fi/politiikka/art-2000012446975.html">Uusi raportti: Tekoälyn kanssa pitää edetä niin nopeasti, että yhteisymmärrystä ei tarvita</a></h3>
-        <p class="meta">Helsingin Sanomat, Politiikka, 30.11.2026 · haastateltavana</p>
-        <p class="desc">Kritisoin, että ulkoministeri Valtosen tilaama tekoälyraportti ohittaa
-        superälyn uhan, vaikka sen piti selvittää tekoälyn ulko- ja turvallisuuspoliittisia vaikutuksia.</p>
-      </li>
-      <li>
-        <h3><a href="https://www.is.fi/digitoday/art-2000012296388.html">”Tekoäly voi saada valtameretkin kiehumaan” – Kuinka se siihen pystyisi?</a></h3>
-        <p class="meta">Ilta-Sanomat, Digitoday, 24.9.2026 · haastateltavana, jatkojuttu</p>
-        <p class="desc">Tekoälyn täydellinen riistäytyminen käsistä on uhka, johon pitää asiantuntijoiden mukaan varautua.</p>
-      </li>
-      <li>
-        <h3><a href="https://www.is.fi/digitoday/tietoturva/art-2000012287673.html">Näin tekoäly tuhoaisi ihmiset</a></h3>
-        <p class="meta">Ilta-Sanomat, Digitoday, 22.9.2026 · haastateltavana</p>
-        <p class="desc">Tekoälyn uhkasta ei ole yhtenäistä näkemystä.</p>
-      </li>
-    </ul>
+      </div>
+      <div>
+        <h2>Tämän vuoksi Suomen tulee</h2>
+        <ol class="demands">
+          <li>ajaa kansainvälistä sopimusta supertekoälyn kehittämisen kieltämiseksi</li>
+          <li>panostaa todentamismekanismeihin, jotka tekisivät sopimuksesta luotettavamman ja suojaisivat paremmin yksityisyyttä.</li>
+        </ol>
+        <div class="paper">
+          <a href="/suosituksia-suomalaiseen-politiikkaan.pdf" hreflang="fi" lang="fi">Suosituksia suomalaiseen politiikkaan</a>
+          <p>Josh Thorsteinson, Nico Penttilä, Vera Sundström, Meeri Kuoppala, Akseli Jussinmäki. 9.11.2026, PDF, 4 sivua.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="ruled en-block" id="in-english" lang="en">
-    <h2>In English</h2>
-    <p>I am a Research Manager at ERA, an AI safety organisation in Cambridge, where I supervise technical AI safety research.
-    My background is in AI safety research and mathematics. I write and
-    speak about the threat of extinction from superintelligent AI and the international
-    governance needed to address it.</p>
-    <p>My op-ed in Helsingin Sanomat, Finland's largest newspaper, was co-written
-    with Nate Soares, director of the Machine Intelligence Research Institute
-    and co-author of the New York Times bestseller <em>If Anyone Builds It,
-    Everyone Dies</em>. We argue that no one has a credible plan for steering
-    the goals of a superintelligence, and that Finland should push for an
-    international treaty prohibiting its development. Such a ban would be
-    verifiable: most cutting-edge AI chips are made by TSMC in Taiwan
-    using EUV lithography machines only ASML in the Netherlands is able to produce. I have also been interviewed on
-    Finnish podcasts and online shows, and by Helsingin Sanomat and Ilta-Sanomat.</p>
+  <section class="contact" id="yhteystiedot">
+    <div class="wrap">
+      <h2>Medialle ja yhteydenotot</h2>
+      <div class="cols">
+        <div class="direct">
+          <a href="mailto:meeri.kuoppala@gmail.com">meeri.kuoppala@gmail.com</a>
+          <a href="tel:+358505365021">+358 50 536 5021</a>
+          <a href="https://www.linkedin.com/in/meeri-kuoppala-4bb941231/">LinkedIn</a>
+        </div>
+        <div class="about">
+          <p>Olen käytettävissä haastatteluihin ja tapaamisiin suomeksi ja englanniksi, esimerkiksi superälyn aiheuttamasta sukupuuttouhasta, tekoälyturvallisuudesta ja tekoälyn kansainvälisestä sääntelystä.</p>
+          <p>Ohjaan ERAssa teknisen tekoälyturvallisuuden tutkimusta. Taustani on tekoälyturvallisuus&shy;tutkimuksessa ja matematiikassa.</p>
+        </div>
+      </div>
+      <footer class="foot">
+        <span>© 2026 Meeri Kuoppala</span>
+        <a href="/en/" lang="en" hreflang="en">In English</a>
+      </footer>
+    </div>
   </section>
-
-  <section class="ruled contact" id="yhteystiedot">
-    <h2>Medialle ja yhteydenotot · Media &amp; contact</h2>
-
-    <p>Olen käytettävissä haastatteluihin ja tapaamisiin
-    suomeksi ja englanniksi, esimerkiksi superälyn aiheuttamasta sukupuuttouhasta,
-    tekoälyturvallisuudesta ja tekoälyn kansainvälisestä sääntelystä.</p>
-
-    <p lang="en"><span class="en-lead">In English:</span> I am available for
-    interviews and meetings in Finnish and English, on
-    topics such as the threat of extinction from superintelligence, AI safety and the
-    international governance of AI.</p>
-
-    <ul>
-      <li><span>Puhelin · Phone</span> <a href="tel:+358505365021">+358 50 536 5021</a></li>
-      <li><span>Sähköposti · Email</span> <a href="mailto:meeri.kuoppala@gmail.com">meeri.kuoppala@gmail.com</a></li>
-      <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/meeri-kuoppala-4bb941231/">linkedin.com/in/meeri-kuoppala</a></li>
-    </ul>
-  </section>
-
-  <footer>
-    <p>© 2026 Meeri Kuoppala · meerikuoppala.fi</p>
-  </footer>
 </main>
+
+<!-- The two animations. film.js shows them and adds the buttons; data-seconds is how long a caption stays. -->
+<dialog class="film" data-film="intro" data-hash="miksi" aria-label="Miksi superäly on vaarallinen, 40 sekunnin animaatio">
+  <div class="scene">
+    <img class="still" src="/two-futures.jpg" alt="Sama ranta kahtena tulevaisuutena: vasemmalla kaupunki ja metsä, oikealla maan peittävät koneet." loading="lazy">
+    <div class="cap" data-seconds="5"><h2>Ihminen on maapallon älykkäin laji.</h2></div>
+    <div class="cap" data-seconds="8"><h2>Olemme muokanneet maailmaa omiin tavoitteisiimme pyrkien.</h2><p>Sivuvaikutuksena muille lajeille on aiheutunut valtavaa haittaa, mukaan lukien sukupuuttoaalto.</p></div>
+    <div class="cap" data-seconds="6"><h2>Nyt tekoäly-yhtiöt kilpailevat siitä, kuka kehittää superälyn ensimmäisenä.</h2><p>Superäly tarkoittaa ihmistä valtavasti älykkäämpää tekoälyä.</p></div>
+    <div class="cap" data-seconds="10.5"><h2>Tapaa ohjata sen tavoitteita ei tunneta.</h2><p>Käytännössä kaikki tavoitteet toteutuvat paremmin suuremmilla resursseilla. Superäly valjastaisi maailman resurssit omiin päämääriinsä.</p></div>
+    <div class="cap" data-seconds="9"><h2>Kaikki kuolisivat. Ei siksi, että tekoäly vihaisi meitä, vaan koska se ei välittäisi meistä.</h2><p>Samoin ihmiset ovat sivuuttaneet eläinten edun tuhotessaan niiden elinympäristöjä.</p></div>
+    <div class="cap" data-seconds="3"><h2>Tämä voidaan vielä estää.</h2><div class="actions"><a class="button" href="#ehdotus">Lue ehdotus</a><a class="plain" href="#haastattelut">Katso haastattelut</a></div></div>
+  </div>
+</dialog>
+<dialog class="film" data-film="oceans" data-hash="valtameret" aria-label="Voisiko tekoäly saada valtameret kiehumaan? 40 sekunnin animaatio">
+  <div class="scene">
+    <img class="still" src="/oceans.jpg" alt="Kuivunut merenpohja, jolla makaa kallellaan laiva. Rannan peittävät koneet, ja viimeinen vesi höyryää." loading="lazy">
+    <div class="cap" data-seconds="6.5"><h2>Voisiko tekoäly oikeasti saada valtameret kiehumaan?</h2><p>Superäly voisi, jos se pyrkisi hellittämättä tavoitteisiin, joita emme tarkoittaneet.</p></div>
+    <div class="cap" data-seconds="6"><h2>Lähes kaikki koneiden käyttämä energia muuttuu lopulta lämmöksi.</h2><p>Nykyisillä määrillä se ei juuri lämmitä maapalloa.</p></div>
+    <div class="cap" data-seconds="8.5" data-counted><h2>Lähes kaikki tavoitteet on helpompi saavuttaa, jos koneita on enemmän.</h2><p>Superäly voisi rakentaa tehtaita, jotka rakentavat uusia tehtaita. Niiden määrä kaksinkertaistuisi kerta toisensa jälkeen.</p></div>
+    <div class="cap" data-seconds="10" data-counted><h2>Noin 14 kaksinkertaistumisen jälkeen valtameret kiehuisivat.</h2><p>Mitä enemmän lämpöä syntyy, sitä kuumemmaksi maapallo tulee. Me kuolisimme jo paljon aiemmin.</p></div>
+    <div class="cap" data-seconds="7"><h2>Jos superäly ei välitä meistä, se ei lopeta, vaikka meille tulisi liian kuuma.</h2><p>Koneet voidaan rakentaa kestämään kuumuutta, johon ihminen kuolisi.</p></div>
+    <div class="cap" data-seconds="3"><h2>Tämä voidaan vielä estää.</h2><div class="actions"><a class="button" href="#ehdotus">Lue ehdotus</a><a class="plain" href="#luvut">Luvut ja lähteet</a></div></div>
+    <p class="count"><b>1×</b> <span>nykyinen energiankulutus</span></p>
+  </div>
+</dialog>
 </body>
 </html>
